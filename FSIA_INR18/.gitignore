@@ -1,0 +1,49 @@
+# Model checkpoints (large binary files)
+checkpoints_fsia/
+
+# Validation and evaluation results
+isr_validation_outputs/
+
+# Paper / manuscript files
+paper/
+
+# Planning and design notes
+plan.md
+plan2.md
+plan3.md
+plan4.md
+plan5.md
+plan6.md
+plan7.md
+plan8.md
+plan9.md
+plan10.md
+plan10_1.md
+plan10_impl.md
+plan11.md
+plan12.md
+
+# Claude local configuration
+.claude/
+**/.claude/
+
+# Scratch and temp files
+edit.txt
+edit2.txt
+t3time_extract.txt
+CLAUDE-old.md
+ds融合方案.txt
+流程图.txt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
